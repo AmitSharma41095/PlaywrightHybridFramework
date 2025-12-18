@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-18T18:04:06 IST" name="Open Cart Test Regression PW Suite" finished-at="2025-12-18T18:04:31 IST" duration-ms="24335">
+    <groups>
+    </groups>
+    <test started-at="2025-12-18T18:04:06 IST" name="Open Cart Home Page Test" finished-at="2025-12-18T18:04:25 IST" duration-ms="18422">
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:06 IST" name="setup" finished-at="2025-12-18T18:04:21 IST" duration-ms="14942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="homePageTitleTest()[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:21 IST" name="homePageTitleTest" finished-at="2025-12-18T18:04:21 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageTitleTest -->
+        <test-method signature="homePageURLTest()[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:22 IST" name="homePageURLTest" finished-at="2025-12-18T18:04:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageURLTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:22 IST" name="searchTest" data-provider="getProductData" finished-at="2025-12-18T18:04:23 IST" duration-ms="616" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Macbook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:23 IST" name="searchTest" data-provider="getProductData" finished-at="2025-12-18T18:04:23 IST" duration-ms="536" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Samsung]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:23 IST" name="searchTest" data-provider="getProductData" finished-at="2025-12-18T18:04:24 IST" duration-ms="537" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[iMac]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@66ac5762]" started-at="2025-12-18T18:04:24 IST" name="tearDown" finished-at="2025-12-18T18:04:25 IST" duration-ms="397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+    </test> <!-- Open Cart Home Page Test -->
+    <test started-at="2025-12-18T18:04:06 IST" name="Open Cart Login Page Test" finished-at="2025-12-18T18:04:31 IST" duration-ms="24335">
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginPageTest@115667d]" started-at="2025-12-18T18:04:06 IST" name="setup" finished-at="2025-12-18T18:04:25 IST" duration-ms="18299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginPageNavigateTest()[pri:1, instance:tests.LoginPageTest@115667d]" started-at="2025-12-18T18:04:25 IST" name="loginPageNavigateTest" finished-at="2025-12-18T18:04:25 IST" duration-ms="931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageNavigateTest -->
+        <test-method signature="forgotPassowrdLinkTest()[pri:2, instance:tests.LoginPageTest@115667d]" started-at="2025-12-18T18:04:26 IST" name="forgotPassowrdLinkTest" finished-at="2025-12-18T18:04:27 IST" duration-ms="1399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPassowrdLinkTest -->
+        <test-method signature="loginTest_negative()[pri:3, instance:tests.LoginPageTest@115667d]" started-at="2025-12-18T18:04:27 IST" name="loginTest_negative" finished-at="2025-12-18T18:04:28 IST" duration-ms="1010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest_negative -->
+        <test-method signature="loginTest_positive()[pri:4, instance:tests.LoginPageTest@115667d]" started-at="2025-12-18T18:04:28 IST" name="loginTest_positive" finished-at="2025-12-18T18:04:30 IST" duration-ms="1668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest_positive -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginPageTest@115667d]" started-at="2025-12-18T18:04:30 IST" name="tearDown" finished-at="2025-12-18T18:04:31 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginPageTest -->
+    </test> <!-- Open Cart Login Page Test -->
+  </suite> <!-- Open Cart Test Regression PW Suite -->
+</testng-results>
